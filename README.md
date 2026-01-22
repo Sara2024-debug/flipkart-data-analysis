@@ -196,3 +196,14 @@ FLIPKART-DATA-ANALYSIS/
 │ └── 01_exploratory_analysis.ipynb # Notebook de análisis exploratorio de datos (EDA)
 │
 └── README.md # Documentación del proyecto
+
+**Cómo ejecutar el proyecto**
+1. Clona o descarga este repositorio.
+2. Asegúrate de tener Python instalado.
+3. Instala las dependencias necesarias:
+   ```bash
+   pip install pandas
+
+**Posibles errores**
+
+La falta de instalación de librerias que seria con el pip instal que dije anteriormente y otro que puede suceder es el de escribir los scripts con las rutas malas ya que no es lo mismo Data que data, y ahí se producen errores.
